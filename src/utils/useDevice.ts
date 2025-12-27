@@ -1,0 +1,12 @@
+import { useWindowDimensions } from 'react-native';
+
+export const useDevice = () => {
+  const { width, height } = useWindowDimensions();
+  const isTablet = Math.min(width, height) >= 768;
+
+  return {
+    width,
+    height,
+    isTablet,
+  };
+};
